@@ -3,10 +3,10 @@ packages:
   - "packages/*"
 
 overrides:
-  vite: npm:@voidzero-dev/vite-plus-core@0.1.22
-  "@react-grab/e2e-app-tanstack-start>vite": 8.1.4
-  "@react-grab/e2e-app-vite-upstream>vite": 8.1.4
-  vitest: npm:@voidzero-dev/vite-plus-test@0.1.22
-  "@voidzero-dev/vite-plus-core": 0.1.22
+  vite: npm:@voidzero-dev/vite-plus-core@1.5.1
+  "@react-grab/e2e-app-tanstack-start>vite": 8.1.7
+  "@react-grab/e2e-app-vite-upstream>vite": 8.1.7
+  vitest: 5.1.0
+  "@voidzero-dev/vite-plus-core": 1.5.1
   react: 19.2.6
   react-dom: 19.2.6
